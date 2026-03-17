@@ -1,0 +1,12 @@
+website,first_party_requests,third_party_requests,total_requests
+https://www.google.com,0,0,0
+https://www.facebook.com,1,2,3
+https://www.amazon.in,0,0,0
+https://www.wikipedia.org,0,1,1
+https://www.reddit.com,0,0,0
+https://www.bbc.com,3,144,147
+https://www.nytimes.com,14,139,153
+https://www.flipkart.com,3,167,170
+https://www.microsoft.com,0,2,2
+https://www.instagram.com,77,28,105
+https://www.linkedin.com,78,5,83
